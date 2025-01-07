@@ -10,4 +10,4 @@
 7. [Bronze](https://github.com/ed-lynn/Proto_Canna/wiki/Bronze)
 8. [Silver](https://github.com/ed-lynn/Proto_Canna/wiki/Silver)
 9. [Gold](https://github.com/ed-lynn/Proto_Canna/wiki/Gold)
-10.[Chroniconium](https://github.com/ed-lynn/Proto_Canna/wiki/Chroniconium)
+10. [Chroniconium](https://github.com/ed-lynn/Proto_Canna/wiki/Chroniconium)
