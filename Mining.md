@@ -1,7 +1,5 @@
 # Resource Node Tiers
 
-***
-
 1. [Copper](https://github.com/ed-lynn/Proto_Canna/wiki/Copper)
 2. [Iron](https://github.com/ed-lynn/Proto_Canna/wiki/Iron)
 3. [Zinc](https://github.com/ed-lynn/Proto_Canna/wiki/Zinc)
