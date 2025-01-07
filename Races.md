@@ -1,15 +1,15 @@
-* Human
-* Elf
+* [Human](https://github.com/ed-lynn/Proto_Canna/wiki/Human)
+* [Elf](https://github.com/ed-lynn/Proto_Canna/wiki/Elf)
 
 ***
 
-* Ork
-* DemiGod
+* [Ork](https://github.com/ed-lynn/Proto_Canna/wiki/Ork)
+* [DemiGod](https://github.com/ed-lynn/Proto_Canna/wiki/DemiGod)
 
 ***
 
-* Goblin
-* Troll
+* [Goblin](https://github.com/ed-lynn/Proto_Canna/wiki/Goblin)
+* [Troll](https://github.com/ed-lynn/Proto_Canna/wiki/Troll)
 
 ***
 
