@@ -1,9 +1,10 @@
-World of CannaCraft
+# CannaCraft #
 
 ***
 
-Welcome to the [Canna Wiki](https://github.com/ed-lynn/Proto_Canna/wiki/About)
-The [Canna](https://github.com/ed-lynn/Proto_Canna/wiki/CannaVerse) wiki encyclopedia with ? pages that anyone can edit!
+## Welcome to the [Canna Wiki](https://github.com/ed-lynn/Proto_Canna/wiki/About)
+
+### The [Canna](https://github.com/ed-lynn/Proto_Canna/wiki/CannaVerse) wiki encyclopedia with ? pages that anyone can edit!
 
 ***
 
