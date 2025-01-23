@@ -24,8 +24,6 @@
 
 [Items](https://github.com/ed-lynn/Proto_Canna/wiki/Items)
 
-[Gear](https://github.com/ed-lynn/Proto_Canna/wiki/Gear)
-
 ***
 
 [Lore](https://github.com/ed-lynn/Proto_Canna/wiki/CannaVerse)
