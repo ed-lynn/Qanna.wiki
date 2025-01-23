@@ -12,7 +12,7 @@
 
 [Classes](https://github.com/ed-lynn/Proto_Canna/wiki/Classes)
 
-[Professions](https://github.com/ed-lynn/Proto_Canna/wiki/Professions)
+[Hobbies](https://github.com/ed-lynn/Proto_Canna/wiki/Hobbies)
 
 [Items](https://github.com/ed-lynn/Proto_Canna/wiki/Items)
 
