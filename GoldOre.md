@@ -1,0 +1,1 @@
+1. Gold [Currency](https://github.com/ed-lynn/Canna/wiki/GoldOre) - _**RARE**_
