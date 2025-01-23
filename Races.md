@@ -1,8 +1,8 @@
 # Player Races
 
-* [Ogre](https://github.com/ed-lynn/Proto_Canna/wiki/Ogre)
+* [Leshi](https://github.com/ed-lynn/Proto_Canna/wiki/Leshi)
 * [Elf](https://github.com/ed-lynn/Proto_Canna/wiki/Elf)
-* [Troll](https://github.com/ed-lynn/Proto_Canna/wiki/Troll)
+* [Spriggan](https://github.com/ed-lynn/Proto_Canna/wiki/Spriggan)
 
 # Non-Player Races
 
