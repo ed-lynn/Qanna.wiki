@@ -1,8 +1,8 @@
 # Materials
 
 [Hemp](https://github.com/ed-lynn/Canna/wiki/Hemp)
-1. [Hemp Fiber](https://github.com/ed-lynn/Canna/wiki/HempFiber)
-2. [Hemp Sugar](https://github.com/ed-lynn/Canna/wiki/HempSugar)
+1. [Hemp Fiber](https://github.com/ed-lynn/Canna/wiki/Hemp-Fiber)
+2. [Hemp Sugar](https://github.com/ed-lynn/Canna/wiki/Hemp-Sugar)
 
 ***
 
