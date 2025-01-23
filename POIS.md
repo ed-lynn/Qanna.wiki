@@ -7,7 +7,7 @@ _Big ass Mountain in the middle of the map that the entire map can see. (ie Sarg
 
 * [Leshi](https://github.com/ed-lynn/Canna/wiki/POIS/Leshi) starting area
 * [Elf](https://github.com/ed-lynn/Canna/wiki/POIS/Elf) starting area
-* [Spriggan](https://github.com/ed-lynn/Canna/wiki/POIS/Spriggan) starting area
+* [Spriggan](https://github.com/ed-lynn/Canna/wiki/Spriggan) starting area
 
 ## Capital Cities
 
