@@ -10,21 +10,15 @@
 
 [Races](https://github.com/ed-lynn/Proto_Canna/wiki/Races)
 
-***
-
 [Classes](https://github.com/ed-lynn/Proto_Canna/wiki/Classes)
-***
-
-[Factions](https://github.com/ed-lynn/Proto_Canna/wiki/Factions)
-***
 
 [Professions](https://github.com/ed-lynn/Proto_Canna/wiki/Professions)
 
-***
-
 [Items](https://github.com/ed-lynn/Proto_Canna/wiki/Items)
 
-***
-
 [Lore](https://github.com/ed-lynn/Proto_Canna/wiki/CannaVerse)
+
+[Locations](https://github.com/ed-lynn/Proto_Canna/wiki/POIS)
+
+
 
