@@ -12,5 +12,11 @@
 
 [Gold Ore](https://github.com/ed-lynn/Canna/wiki/GoldOre)
 
+***
+
+[Produce](https://github.com/ed-lynn/Canna/wiki/Produce)
+
+[Meat](https://github.com/ed-lynn/Canna/wiki/Meat)
+
 
 
