@@ -1,4 +1,4 @@
-# CannaCraft #
+# Canna #
 
 ***
 
