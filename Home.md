@@ -28,5 +28,5 @@
 
 ***
 
-[Lore](https://github.com/ed-lynn/Proto_Canna/wiki/Lore)
+[Lore](https://github.com/ed-lynn/Proto_Canna/wiki/CannaVerse)
 
