@@ -1,30 +1,30 @@
-_Medieval Time period similar to reality_
+> Medieval Time period similar to reality
 
-_Two opposing factions at war_
+> Two opposing factions at war
 
-_Support for factions falling, Faction Control deteriorating_
+> Support for factions falling, Faction Control deteriorating
 
-**1500 BHE** [Before Herb Era] - "jesus" bornt (0 CE)
+* **1500 BHE** [Before Herb Era] - _"jesus" bornt (0 CE)_
 
-**0 HE** [Herb Era] - Discovery of CannaDynamics
+* **0 HE** [Herb Era] - _Discovery of CannaDynamics_
 
-**50 HE** - Official Fall of Faction Control
+* **50 HE** - _Official Fall of Faction Control_
 
-_yada yada yada_
+> yada yada yada
 
-_shit starts evolving_
+> shit starts evolving
 
-_magic and dragons and shit_
+> magic and dragons and shit
 
-_Humans nearly extinct_
+> [Humans](https://github.com/ed-lynn/Proto_Canna/wiki/Human) nearly extinct
 
-_Ogres(beast), Elves(Humanoid), and Trolls(smoll) are the sentient races now_
+> [Leshi](https://github.com/ed-lynn/Proto_Canna/wiki/Leshi), [Elves](https://github.com/ed-lynn/Proto_Canna/wiki/Elf), and [Spriggans](https://github.com/ed-lynn/Proto_Canna/wiki/Spriggan) are the sentient races now
 
-**2000 HE** - Current Day
+* **2000 HE** - _Current Day_
 
-_Both factions attempting to recruit and regain control_
+> Both factions attempting to recruit and regain control
 
-_Third "Ronan" Faction developing that is morally against Faction warfare_
+> Third "Ronan" Faction developing that is morally against Faction warfare
 
-_Drums of War Thunder Again Bitch_
+> _Drums of War Thunder Again Bitch_
 
