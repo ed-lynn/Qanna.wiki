@@ -5,9 +5,9 @@ _Big ass Mountain in the middle of the map that the entire map can see. (ie Sarg
 
 ## Starting areas
 
-* Ogre starting area
-* Elf starting area
-* Troll starting area
+* [Leshi](https://github.com/ed-lynn/Canna/wiki/POIS/Leshi) starting area
+* [Elf](https://github.com/ed-lynn/Canna/wiki/POIS/Elf) starting area
+* [Spriggan](https://github.com/ed-lynn/Canna/wiki/POIS/Spriggan) starting area
 
 ## Capital Cities
 
