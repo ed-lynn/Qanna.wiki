@@ -1,7 +1,5 @@
 # Points of Interest
 
-## [Mt. Drugs](https://github.com/ed-lynn/Canna/wiki/Mt-Drugs)
-
 ## Starting areas
 
 * [Leshi](https://github.com/ed-lynn/Canna/wiki/POIS/Leshi) starting area
@@ -19,3 +17,9 @@
 ## Smoke Realm
 
 ## Caves
+
+## Legendary Locations
+
+* [Mt. Drugs](https://github.com/ed-lynn/Canna/wiki/Mt-Drugs)
+
+* [Drug Lake](https://github.com/ed-lynn/Canna/wiki/Drug-Lake)
