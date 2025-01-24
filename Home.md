@@ -16,8 +16,6 @@
 
 [Items](https://github.com/ed-lynn/Proto_Canna/wiki/Items)
 
-[Locations](https://github.com/ed-lynn/Proto_Canna/wiki/POIS)
-
 [Travel](https://github.com/ed-lynn/Proto_Canna/wiki/Travel)
 
 
