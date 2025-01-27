@@ -1,21 +1,24 @@
-### Weapons - `WIP`
+# Weapons - `WIP`
+
+### Melee
 
 1. Sword (slash)
 2. Axe (slash) / (blunt)
 3. Mace (blunt)
+### Ranged
 
-1.Bow (slash)
-2.Sling (blunt)
+1. Bow (slash)
+2. Sling (blunt)
 
 
-### Armor - `WIP`
+# Armor - `WIP`
 
 1. Head
 2. Trinket
 3. Gloves
 4. Boots
 
-### Bags - `WIP`
+# Bags - `WIP`
 
 _upgrade bag or collect more?_
 
