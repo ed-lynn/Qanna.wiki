@@ -1,15 +1,23 @@
-### [Weapons](https://github.com/ed-lynn/Proto_Canna/wiki/Weapons)
+### Weapons - `WIP`
 
-1. [Melee](https://github.com/ed-lynn/Proto_Canna/wiki/Head)
-2. [Ranged](https://github.com/ed-lynn/Proto_Canna/wiki/Ranged)
+1. Sword (slash)
+2. Axe (slash) / (blunt)
+3. Mace (blunt)
 
-### [Armor](https://github.com/ed-lynn/Proto_Canna/wiki/Armor)
+1.Bow (slash)
+2.Sling (blunt)
 
-1. [Head](https://github.com/ed-lynn/Proto_Canna/wiki/Head)
-2. [Trinket](https://github.com/ed-lynn/Proto_Canna/wiki/Trinket)
-3. [Gloves](https://github.com/ed-lynn/Proto_Canna/wiki/Gloves)
-4. [Boots](https://github.com/ed-lynn/Proto_Canna/wiki/Boots)
 
-### [Bags](https://github.com/ed-lynn/Proto_Canna/wiki/Bags)
+### Armor - `WIP`
 
-[Bag of Bagging](https://github.com/ed-lynn/Proto_Canna/wiki/Bag-of-Bagging)
+1. Head
+2. Trinket
+3. Gloves
+4. Boots
+
+### Bags - `WIP`
+
+_upgrade bag or collect more?_
+
+* [Stash of Bagging](https://github.com/ed-lynn/Proto_Canna/wiki/Stash-of-Bagging)
+* [Stash of Sacking](https://github.com/ed-lynn/Proto_Canna/wiki/Stash-of-Sacking)
