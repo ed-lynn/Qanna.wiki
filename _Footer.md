@@ -1,1 +1,1 @@
-[Home](https://github.com/ed-lynn/Canna/wiki) - [Link Text](mailto:eddie.lynn@gmail.com)
+[Home](https://github.com/ed-lynn/Canna/wiki)
