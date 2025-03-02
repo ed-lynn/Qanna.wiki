@@ -1,1 +1,1 @@
-[Home](https://github.com/ed-lynn/Canna/wiki)
+[Home](https://github.com/ed-lynn/Qanna/wiki)
