@@ -1,13 +1,13 @@
-# [Cantheon](https://github.com/ed-lynn/Proto_Canna/wiki/Cantheon)
+# [Cantheon](https://github.com/ed-lynn/Qanna/wiki/Cantheon)
 
-### [Satvia](https://github.com/ed-lynn/Proto_Canna/wiki/Satvia) - God of Sativa
+### [Satvia](https://github.com/ed-lynn/Qanna/wiki/Satvia) - God of Sativa
 
-### [Fung](https://github.com/ed-lynn/Proto_Canna/wiki/Fung) - God of Mushrooms
+### [Fung](https://github.com/ed-lynn/Qanna/wiki/Fung) - God of Mushrooms
 
-### [Gloria](https://github.com/ed-lynn/Proto_Canna/wiki/Gloria) - God of Morning Glory
+### [Gloria](https://github.com/ed-lynn/Qanna/wiki/Gloria) - God of Morning Glory
 
 ***
 
-## [Timeline](https://github.com/ed-lynn/Proto_Canna/wiki/Timeline)
+## [Timeline](https://github.com/ed-lynn/Qanna/wiki/Timeline)
 
-## [Races](https://github.com/ed-lynn/Proto_Canna/wiki/Races)
+## [Races](https://github.com/ed-lynn/Qanna/wiki/Races)
