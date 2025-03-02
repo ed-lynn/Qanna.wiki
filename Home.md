@@ -14,8 +14,6 @@ Alright, man, so Qanna’s this huge, far-out island-continent, ya dig? The whol
 ***
 [Races](https://github.com/ed-lynn/Canna/wiki/Races)
 
-[Classes](https://github.com/ed-lynn/Canna/wiki/Classes)
-
 [Hobbies](https://github.com/ed-lynn/Canna/wiki/Hobbies) - _professions_
 
 [Items](https://github.com/ed-lynn/Canna/wiki/Items)
