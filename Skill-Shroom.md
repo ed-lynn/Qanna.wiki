@@ -1,1 +1,0 @@
-* Earn 1 Skill Point
